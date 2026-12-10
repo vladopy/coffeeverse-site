@@ -89,6 +89,19 @@ h1, h2, h3, .navbar-brand {
     --bs-card-border-radius: var(--bs-border-radius);
 }
 
+.table {
+    --bs-table-bg: #FFFFFF;
+}
+
+    .table th,
+    .table td {
+        padding: 12px 18px;
+    }
+
+    .table thead th {
+        border-bottom-width: 1px;
+    }
+
 .cart-badge {
     background-color: #C25E26;
     color: #FFFFFF;
