@@ -1,0 +1,51 @@
+:root {
+    --bs-body-bg: #FAF7F2;
+    --bs-body-color: #261C14;
+    --bs-body-font-family: 'Inter', sans-serif;
+    --bs-secondary-color: #6F6259;
+    --bs-border-radius: 16px;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Lora', Georgia, serif;
+    font-weight: 400;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.btn-primary {
+    --bs-btn-bg: #C25E26;
+    --bs-btn-border-color: #C25E26;
+    --bs-btn-hover-bg: #A84E1C;
+    --bs-btn-hover-border-color: #A84E1C;
+    --bs-btn-active-bg: #A84E1C;
+    --bs-btn-active-border-color: #A84E1C;
+    --bs-btn-focus-shadow-rgb: 194, 94, 38;
+}
+
+.text-primary {
+    color: #C25E26 !important;
+}
+
+.text-muted, .hero-eyebrow {
+    color: #6F6259 !important;
+}
+
+.card-img-placeholder {
+    height: 180px;
+    background-color: #e9ecef;
+    border-top-left-radius: var(--bs-border-radius);
+    border-top-right-radius: var(--bs-border-radius);
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #E8E2D9;
+    border-radius: var(--bs-border-radius);
+}
+
+.bg-dark {
+    background-color: #261C14 !important;
+}
