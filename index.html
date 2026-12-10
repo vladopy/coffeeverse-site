@@ -43,6 +43,9 @@
                         <a class="nav-link" href="#delivery">Доставка</a>
                     </li>
                 </ul>
+                <a href="#order" class="cart-badge ms-lg-3 mt-2 mt-lg-0">
+                    Кошик: <span class="cart-count" id="cart-count">0</span>
+                </a>
             </div>
         </div>
     </nav>
@@ -74,7 +77,7 @@
                             <h3 class="card-title h5">Ethiopia Yirgacheffe</h3>
                             <p class="card-text text-muted">Яскрава кава з вираженими нотами бергамоту, жасмину та стиглих цитрусів.</p>
                             <span class="fs-5 text-primary mb-3">500 г / 530 грн</span>
-                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                            <button type="button" class="btn btn-primary mt-auto add-to-cart">Купити</button>
                         </div>
                     </article>
                 </div>
@@ -87,7 +90,7 @@
                             <h3 class="card-title h5">Colombia Supremo</h3>
                             <p class="card-text text-muted">Збалансований смак з відтінками чорного шоколаду, карамелі та червоного яблука.</p>
                             <span class="fs-5 text-primary mb-3">500 г / 470 грн</span>
-                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                            <button type="button" class="btn btn-primary mt-auto add-to-cart">Купити</button>
                         </div>
                     </article>
                 </div>
@@ -100,7 +103,7 @@
                             <h3 class="card-title h5">Brazil Cerrado</h3>
                             <p class="card-text text-muted">Класична щільна кава з горіхово-кремовими нотами та тривалим солодким посмаком.</p>
                             <span class="fs-5 text-primary mb-3">500 г / 430 грн</span>
-                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                            <button type="button" class="btn btn-primary mt-auto add-to-cart">Купити</button>
                         </div>
                     </article>
                 </div>
@@ -113,7 +116,7 @@
                             <h3 class="card-title h5">Kenya AA Nyeri</h3>
                             <p class="card-text text-muted">Виразна соковита кава з насиченою ягідною кислотністю, нотами чорної смородини та ожинового джему.</p>
                             <span class="fs-5 text-primary mb-3">500 г / 560 грн</span>
-                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                            <button type="button" class="btn btn-primary mt-auto add-to-cart">Купити</button>
                         </div>
                     </article>
                 </div>
@@ -126,7 +129,7 @@
                             <h3 class="card-title h5">Guatemala Antigua</h3>
                             <p class="card-text text-muted">Шовковистий і глибокий смак із виразними нотами темного какао, димної карамелі та солодкого персика.</p>
                             <span class="fs-5 text-primary mb-3">500 г / 490 грн</span>
-                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                            <button type="button" class="btn btn-primary mt-auto add-to-cart">Купити</button>
                         </div>
                     </article>
                 </div>
@@ -139,13 +142,14 @@
                             <h3 class="card-title h5">Costa Rica Tarrazu</h3>
                             <p class="card-text text-muted">Яскравий і чистий смак із виразними нотами стиглих цитрусів, молочного шоколаду та ніжним медовим посмаком.</p>
                             <span class="fs-5 text-primary mb-3">500 г / 580 грн</span>
-                            <a href="#order" class="btn btn-primary mt-auto">Купити</a>
+                            <button type="button" class="btn btn-primary mt-auto add-to-cart">Купити</button>
                         </div>
                     </article>
                 </div>
 
             </div>
         </section>
+
 
         <section class="container py-5" id="about">
             <div class="col-lg-8">
@@ -194,7 +198,7 @@
 
         <section class="container py-5" id="order">
             <h2 class="order-heading mb-4">Замовлення</h2>
-            <form class="row g-3 col-lg-8" action="#" method="post">
+            <form class="row g-3 col-lg-8" id="order-form" action="#" method="post">
                 <div class="col-md-6">
                     <label for="name" class="form-label">Ваше ім'я</label>
                     <input type="text" class="form-control" id="name" name="username" placeholder="Владислав" required>
@@ -244,6 +248,7 @@
     </footer>
 
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/order.js"></script>
 
 </body>
 </html>
