@@ -24,6 +24,11 @@ h1, h2, h3, .navbar-brand {
     --bs-navbar-active-color: #C25E26;
 }
 
+.navbar-toggler:focus {
+    border-color: var(--bs-navbar-hover-color);
+    box-shadow: 0 0 0 0.2rem rgba(194, 94, 38, 0.2);
+}
+
 .navbar,
 .btn {
     -webkit-user-select: none;
@@ -175,5 +180,10 @@ textarea.form-control {
 
     .hero-text br {
         display: none;
+    }
+    .table th,
+    .table td {
+        padding: 10px 8px;
+        font-size: 14px;
     }
 }
