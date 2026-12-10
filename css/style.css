@@ -4,6 +4,10 @@
     --bs-body-font-family: 'Inter', sans-serif;
     --bs-secondary-color: #6F6259;
     --bs-border-radius: 16px;
+    --bs-primary: #C25E26;
+    --bs-primary-rgb: 194, 94, 38;
+    --bs-dark: #261C14;
+    --bs-dark-rgb: 38, 28, 20;
 }
 
 h1, h2, h3, .navbar-brand {
@@ -11,8 +15,56 @@ h1, h2, h3, .navbar-brand {
     font-weight: 400;
 }
 
+.navbar {
+    --bs-navbar-brand-font-size: 24px;
+    --bs-navbar-brand-color: #261C14;
+    --bs-navbar-brand-hover-color: #261C14;
+    --bs-navbar-color: #261C14;
+    --bs-navbar-hover-color: #C25E26;
+    --bs-navbar-active-color: #C25E26;
+}
+
+.navbar,
+.btn {
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+
 .navbar-brand {
     font-weight: 700;
+}
+
+.navbar-nav .nav-link {
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.hero-eyebrow {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    color: #261C14;
+}
+
+.hero-text {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: var(--bs-secondary-color);
+}
+
+.catalog-heading,
+.delivery-heading,
+.order-heading {
+    font-size: 2.25rem;
+    line-height: 1.2;
+    color: #261C14;
 }
 
 .btn-primary {
@@ -23,29 +75,26 @@ h1, h2, h3, .navbar-brand {
     --bs-btn-active-bg: #A84E1C;
     --bs-btn-active-border-color: #A84E1C;
     --bs-btn-focus-shadow-rgb: 194, 94, 38;
+    padding: 8px 20px;
 }
 
-.text-primary {
-    color: #C25E26 !important;
-}
-
-.text-muted, .hero-eyebrow {
-    color: #6F6259 !important;
-}
-
-.card-img-placeholder {
-    height: 180px;
-    background-color: #e9ecef;
-    border-top-left-radius: var(--bs-border-radius);
-    border-top-right-radius: var(--bs-border-radius);
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
 }
 
 .card {
-    background-color: #FFFFFF;
-    border: 1px solid #E8E2D9;
-    border-radius: var(--bs-border-radius);
+    --bs-card-bg: #FFFFFF;
+    --bs-card-border-color: #E8E2D9;
+    --bs-card-border-radius: var(--bs-border-radius);
 }
 
-.bg-dark {
-    background-color: #261C14 !important;
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .hero-text br {
+        display: none;
+    }
 }
