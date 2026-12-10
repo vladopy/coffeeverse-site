@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vladopy.github.io/coffeeverse-site/sitemap.xml
